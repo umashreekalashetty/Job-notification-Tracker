@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification Preferences — Job Notification App</title>
+    <link rel="stylesheet" href="css/design-tokens.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- TOP BAR -->
+        <header class="top-bar">
+            <div class="top-bar-container">
+                <div class="top-bar-left">
+                    <h4>Job Notification</h4>
+                </div>
+                <div class="top-bar-center">
+                    <span class="progress-indicator">Step 2 of 5</span>
+                </div>
+                <div class="top-bar-right">
+                    <span class="status-badge in-progress">
+                        <span class="status-dot"></span>
+                        In Progress
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTEXT HEADER -->
+        <div class="context-header">
+            <div class="context-header-container">
+                <h1>Notification Preferences</h1>
+                <p class="context-header-subtext">
+                    Control how and when you hear about new job opportunities.
+                </p>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div class="main-container">
+                <!-- PRIMARY WORKSPACE (70%) -->
+                <div class="workspace">
+                    <section class="workspace-section">
+                        <h2>How Often</h2>
+                        <p>Choose how frequently you want to receive job notifications.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Notification Frequency</label>
+                            <select>
+                                <option>Real-time - Instant alerts as jobs match</option>
+                                <option>Daily - One digest each morning</option>
+                                <option>Weekly - Sunday evening roundup</option>
+                                <option>Never - Disable notifications</option>
+                            </select>
+                            <span class="form-hint">Real-time delivery means you'll get notifications immediately when a matching job is posted.</span>
+                        </div>
+                    </section>
+
+                    <section class="workspace-section">
+                        <h2>Job Categories</h2>
+                        <p>Which types of roles should we notify you about?</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox" checked> Product Management
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox"> Engineering
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox"> Design
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox"> Operations
+                            </label>
+                        </div>
+                    </section>
+
+                    <section class="workspace-section">
+                        <h2>Location</h2>
+                        <p>Tell us where you're looking to work.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Work Location</label>
+                            <select>
+                                <option>Remote - Anywhere in the world</option>
+                                <option>Hybrid - Mix of office and remote</option>
+                                <option>On-Site - Physical office location</option>
+                                <option>No Preference</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Geographic Focus</label>
+                            <input type="text" placeholder="e.g., San Francisco, Bay Area, California">
+                            <span class="form-hint">Leave blank for worldwide results</span>
+                        </div>
+                    </section>
+
+                    <section class="workspace-section">
+                        <h2>Notification Channels</h2>
+                        <p>Where should we send your notifications?</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox" checked> Email
+                            </label>
+                            <span class="form-hint">Sent to your@email.com</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox"> SMS
+                            </label>
+                            <span class="form-hint">Standard message rates apply</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">
+                                <input type="checkbox"> In-app notification
+                            </label>
+                            <span class="form-hint">You'll see a badge in your dashboard</span>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- SECONDARY PANEL (30%) -->
+                <aside class="sidebar">
+                    <div class="sidebar-panel">
+                        <h3>This Step</h3>
+                        <p>Your notification preferences tell our system what opportunities are relevant to you. The more specific you are, the better our recommendations.</p>
+                    </div>
+
+                    <div class="sidebar-panel">
+                        <h3>Example Prompt</h3>
+                        <p>Here's what you'd tell a recruiter:</p>
+                        <div class="code-block">
+                            <div class="code-block-header">
+                                <div class="code-block-label">Your Profile Snapshot</div>
+                                <button class="copy-btn">Copy</button>
+                            </div>
+                            <code>I'm looking for a product management role at a remote-first company. I want real-time notifications about startups in the SF Bay Area that are raising Series A or B funding.</code>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-panel">
+                        <div class="sidebar-actions">
+                            <button class="btn btn-primary">Save Preferences</button>
+                            <button class="btn btn-secondary">Reset to Defaults</button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <!-- PROOF FOOTER -->
+        <footer class="proof-footer">
+            <div class="proof-footer-container">
+                <h3>This Page</h3>
+                <ul class="proof-checklist">
+                    <li class="proof-item complete">
+                        <span class="proof-checkbox">✓</span>
+                        UI Built
+                    </li>
+                    <li class="proof-item">
+                        <span class="proof-checkbox">□</span>
+                        Logic Working
+                    </li>
+                    <li class="proof-item">
+                        <span class="proof-checkbox">□</span>
+                        Tests Passed
+                    </li>
+                    <li class="proof-item">
+                        <span class="proof-checkbox">□</span>
+                        Deployed
+                    </li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

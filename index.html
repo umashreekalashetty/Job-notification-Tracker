@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Notification App - Design System</title>
+    <link rel="stylesheet" href="css/design-tokens.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <style>
+        /* Documentation-specific styles */
+        .ds-section {
+            padding: var(--spacing-xl) var(--spacing-lg);
+            border-bottom: var(--border-subtle);
+        }
+
+        .ds-intro {
+            background-color: var(--color-white);
+            padding: var(--spacing-xl) var(--spacing-lg);
+        }
+
+        .ds-intro h1 {
+            margin: 0 0 var(--spacing-md) 0;
+        }
+
+        .ds-intro p {
+            color: var(--color-text-secondary);
+            font-size: var(--body-lg-size);
+            max-width: var(--text-max-width);
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        @media (max-width: 768px) {
+            .principles-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .principle-card {
+            background-color: var(--color-white);
+            border: var(--border-standard);
+            padding: var(--spacing-md);
+            border-radius: var(--border-radius);
+        }
+
+        .principle-card h3 {
+            margin-top: 0;
+            color: var(--color-accent);
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .color-swatch {
+            border: var(--border-standard);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+
+        .color-preview {
+            width: 100%;
+            height: 100px;
+        }
+
+        .color-info {
+            padding: var(--spacing-md);
+            background-color: var(--color-white);
+        }
+
+        .color-name {
+            font-weight: 500;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .color-hex {
+            font-family: 'Monaco', 'Courier New', monospace;
+            font-size: var(--body-sm-size);
+            color: var(--color-text-tertiary);
+        }
+
+        .spacing-demo {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+            margin-top: var(--spacing-lg);
+        }
+
+        .spacing-box {
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 500;
+            border-radius: var(--border-radius);
+            font-size: var(--body-sm-size);
+        }
+
+        .spacing-xs { width: 80px; height: 80px; }
+        .spacing-sm { width: 120px; height: 80px; }
+        .spacing-md { width: 160px; height: 80px; }
+        .spacing-lg { width: 240px; height: 80px; }
+        .spacing-xl { width: 320px; height: 80px; }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .button-showcase {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            padding: var(--spacing-md);
+            background-color: var(--color-white);
+            border: var(--border-standard);
+            border-radius: var(--border-radius);
+        }
+
+        .button-showcase h4 {
+            margin: 0;
+        }
+
+        .form-showcase {
+            max-width: 500px;
+            background-color: var(--color-white);
+            border: var(--border-standard);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-top: var(--spacing-lg);
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        @media (max-width: 768px) {
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .alert-demo {
+            margin-top: var(--spacing-lg);
+        }
+
+        .container-doc {
+            max-width: var(--container-max-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-lg);
+        }
+    </style>
+</head>
+<body>
+    <!-- INTRO SECTION -->
+    <div class="ds-intro">
+        <div class="container-doc">
+            <h1>Job Notification App — Design System</h1>
+            <p>A premium SaaS design system built on principles of calm, intention, and confidence. No fluff. No gradients. No noise. Everything serves a purpose.</p>
+            
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <h3>Calm</h3>
+                    <p>Generous whitespace, restful colors, and predictable interactions. The interface steps back—your work is the focus.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>Intentional</h3>
+                    <p>Every spacing value, color, and interaction is chosen deliberately. No random sizes. No "that looked good" decisions.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>Coherent</h3>
+                    <p>Strict design rules create consistency. Users know what to expect. The interface feels like one unified product.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>Confident</h3>
+                    <p>Serif headings, deep accents, and bold layouts. We're not asking permission—we're inviting users into a premium experience.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COLOR SYSTEM -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Color System</h2>
+            <p>A limited, intentional palette. Four functional colors + neutrals. No exceptions to this rule.</p>
+            
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: #F7F6F3;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Background</div>
+                        <div class="color-hex">#F7F6F3</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: #111111;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Primary Text</div>
+                        <div class="color-hex">#111111</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: #8B0000;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Accent (Deep Red)</div>
+                        <div class="color-hex">#8B0000</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: #4A7C59;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Success (Muted Green)</div>
+                        <div class="color-hex">#4A7C59</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: #9B7D2F;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Warning (Muted Amber)</div>
+                        <div class="color-hex">#9B7D2F</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: #DDDAD5;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Border</div>
+                        <div class="color-hex">#DDDAD5</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TYPOGRAPHY -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Typography</h2>
+            <p>Serif headings convey confidence. Clean sans-serif for body text ensures readability. Generous line-height creates breathing room.</p>
+            
+            <div style="margin-top: var(--spacing-lg);">
+                <div style="margin-bottom: var(--spacing-xl);">
+                    <div style="font-size: 12px; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: var(--spacing-xs);">Heading XL (48px)</div>
+                    <h1 style="margin: 0;">A Calm and Intentional Headline</h1>
+                </div>
+
+                <div style="margin-bottom: var(--spacing-xl);">
+                    <div style="font-size: 12px; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: var(--spacing-xs);">Heading LG (36px)</div>
+                    <h2 style="margin: 0;">Section Header with Purpose</h2>
+                </div>
+
+                <div style="margin-bottom: var(--spacing-xl);">
+                    <div style="font-size: 12px; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: var(--spacing-xs);">Body LG (18px, 1.8 line-height)</div>
+                    <p class="body-lg" style="margin: 0;">This is how body text should feel—generous line-height creates rhythm and readability. Users spend time reading this, so make it comfortable.</p>
+                </div>
+
+                <div style="margin-bottom: var(--spacing-xl);">
+                    <div style="font-size: 12px; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: var(--spacing-xs);">Body MD (16px, 1.6 line-height)</div>
+                    <p class="body-md" style="margin: 0;">Standard body text for descriptions, labels, and supplementary information. Still readable, still intentional.</p>
+                </div>
+
+                <div style="margin-bottom: var(--spacing-xl);">
+                    <div style="font-size: 12px; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: var(--spacing-xs);">Body SM (14px, secondary colors)</div>
+                    <p class="body-sm" style="margin: 0;">Used for hints, timestamps, and tertiary information. Always pairs with secondary text colors.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SPACING SYSTEM -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Spacing System</h2>
+            <p>Only five values. 8px, 16px, 24px, 40px, 64px. Never random. Every pixel serves the hierarchy.</p>
+            
+            <div class="spacing-demo">
+                <div class="spacing-box spacing-xs">8px (xs)</div>
+                <div class="spacing-box spacing-sm">16px (sm)</div>
+                <div class="spacing-box spacing-md">24px (md)</div>
+                <div class="spacing-box spacing-lg">40px (lg)</div>
+                <div class="spacing-box spacing-xl">64px (xl)</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Buttons</h2>
+            <p>Four button styles. Consistent sizing. Clear hierarchy through color and state.</p>
+            
+            <div class="button-grid">
+                <div class="button-showcase">
+                    <h4>Primary Button</h4>
+                    <button class="btn btn-primary">Save Changes</button>
+                    <button class="btn btn-primary" disabled>Disabled</button>
+                    <small>Deep red. Solid. Commands action.</small>
+                </div>
+
+                <div class="button-showcase">
+                    <h4>Secondary Button</h4>
+                    <button class="btn btn-secondary">Cancel</button>
+                    <button class="btn btn-secondary" disabled>Disabled</button>
+                    <small>Outlined. Secondary actions.</small>
+                </div>
+
+                <div class="button-showcase">
+                    <h4>Tertiary (Ghost)</h4>
+                    <button class="btn btn-tertiary">Learn More</button>
+                    <button class="btn btn-tertiary" disabled>Disabled</button>
+                    <small>Minimal. Links dressed as buttons.</small>
+                </div>
+
+                <div class="button-showcase">
+                    <h4>Large Variant</h4>
+                    <button class="btn btn-primary btn-lg">Get Started</button>
+                    <small>For hero sections & CTAs.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FORMS -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Form Elements</h2>
+            <p>Clean borders. Clear focus states. Error states that explain what went wrong.</p>
+            
+            <div class="form-showcase">
+                <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" placeholder="you@example.com">
+                    <span class="form-hint">We'll never share your email.</span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Job Title</label>
+                    <input type="text" placeholder="e.g., Product Manager">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Feedback</label>
+                    <textarea placeholder="Tell us what you think..." rows="4"></textarea>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label class="form-label">Status</label>
+                    <select>
+                        <option>Active</option>
+                        <option>Inactive</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ALERTS & STATES -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Alerts & Status States</h2>
+            <p>Every state explains what happened and what to do next. Never blame the user.</p>
+            
+            <div class="alert-demo">
+                <div class="alert alert-success">
+                    <h4>Success</h4>
+                    <p style="margin: 0;">Your changes have been saved. The update will appear across all devices in a few moments.</p>
+                </div>
+
+                <div class="alert alert-warning">
+                    <h4>Warning</h4>
+                    <p style="margin: 0;">You have 3 notifications pending. Review them to stay on top of new opportunities.</p>
+                </div>
+
+                <div class="alert alert-error">
+                    <h4>Error</h4>
+                    <p style="margin: 0;">We couldn't save your changes. Please check your connection and try again. If this persists, contact support.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: var(--spacing-lg);">
+                <h3 style="margin-bottom: var(--spacing-md);">Status Badges</h3>
+                <div class="flex gap-sm" style="flex-wrap: wrap;">
+                    <span class="badge badge-neutral">Not Started</span>
+                    <span class="badge badge-warning">In Progress</span>
+                    <span class="badge badge-success">Complete</span>
+                    <span class="badge badge-error">Blocked</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Cards & Content Containers</h2>
+            <p>Subtle borders, no shadows. Content is the focus, not the container.</p>
+            
+            <div class="comparison-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Standard Card</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>A clean content container with subtle boundaries. Used for job postings, notifications, and featured content.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-tertiary">View Details</button>
+                    </div>
+                </div>
+
+                <div class="card-empty">
+                    <h3>Empty State</h3>
+                    <p>No jobs matching your criteria yet. Adjust your filters to see more opportunities.</p>
+                    <button class="btn btn-primary">Edit Filters</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LAYOUT DEMO -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Global Layout Structure</h2>
+            <p>Every page follows this predictable structure. Users always know where they are.</p>
+            
+            <div style="background: linear-gradient(180deg, #F3F2F0 0%, #EFEFED 100%); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-top: var(--spacing-lg); border: var(--border-standard);">
+                <div style="background: var(--color-white); padding: var(--spacing-md); border-radius: var(--border-radius); margin-bottom: var(--spacing-sm);">
+                    <small style="color: var(--color-text-secondary); font-weight: 500;">TOP BAR: App Name | Progress (Step X/Y) | Status Badge</small>
+                </div>
+                <div style="background: var(--color-white); padding: var(--spacing-md); border-radius: var(--border-radius); margin-bottom: var(--spacing-sm);">
+                    <small style="color: var(--color-text-secondary); font-weight: 500;">CONTEXT HEADER: Large Title + One-line Subtext</small>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-sm);">
+                    <div style="background: var(--color-white); padding: var(--spacing-md); border-radius: var(--border-radius);">
+                        <small style="color: var(--color-text-secondary); font-weight: 500;">PRIMARY WORKSPACE (70%)</small>
+                    </div>
+                    <div style="background: var(--color-white); padding: var(--spacing-md); border-radius: var(--border-radius);">
+                        <small style="color: var(--color-text-secondary); font-weight: 500;">SECONDARY PANEL (30%)</small>
+                    </div>
+                </div>
+                <div style="background: var(--color-white); padding: var(--spacing-md); border-radius: var(--border-radius); margin-top: var(--spacing-sm);">
+                    <small style="color: var(--color-text-secondary); font-weight: 500;">PROOF FOOTER: Checklist (UI Built | Logic Working | Tests Passed | Deployed)</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CODE BLOCKS -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Code Blocks & Copyable Prompts</h2>
+            <p>For copy-paste-friendly content. Clean monospace font. Easy copy button.</p>
+            
+            <div class="code-block" style="margin-top: var(--spacing-lg);">
+                <div class="code-block-header">
+                    <div class="code-block-label">CSS Custom Property</div>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <code>--color-accent: #8B0000;
+--spacing-md: 24px;
+--font-serif: 'Georgia', serif;</code>
+            </div>
+        </div>
+    </div>
+
+    <!-- INTERACTION RULES -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Interaction Rules</h2>
+            <p>Smooth but not slow. Intentional but not showy.</p>
+            
+            <div style="background-color: var(--color-white); border: var(--border-standard); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-top: var(--spacing-lg);">
+                <ul class="checklist">
+                    <li>
+                        <span class="checklist-icon">✓</span>
+                        <strong>Transitions:</strong> 150–200ms, ease-in-out
+                    </li>
+                    <li>
+                        <span class="checklist-icon">✓</span>
+                        <strong>No bounce.</strong> No parallax. No animation noise.
+                    </li>
+                    <li>
+                        <span class="checklist-icon">✓</span>
+                        <strong>Focus states:</strong> Clear outline indicators
+                    </li>
+                    <li>
+                        <span class="checklist-icon">✓</span>
+                        <strong>Hover states:</strong> Subtle border/background changes
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHECKLIST / PROOF FOOTER EXAMPLE -->
+    <div class="ds-section">
+        <div class="container-doc">
+            <h2>Proof Footer Example</h2>
+            <p>Every page ends with this checklist. Clear accountability.</p>
+            
+            <div style="background-color: var(--color-white); border: var(--border-standard); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-top: var(--spacing-lg);">
+                <h3 style="margin-top: 0;">This Page</h3>
+                <ul class="checklist" style="margin: 0;">
+                    <li class="complete">
+                        <span class="checklist-icon">✓</span>
+                        <strong>Design System Built</strong> – All tokens, components, and layouts defined
+                    </li>
+                    <li>
+                        <span class="checklist-icon">□</span>
+                        <strong>Product Features</strong> – Coming next
+                    </li>
+                    <li>
+                        <span class="checklist-icon">□</span>
+                        <strong>Interactive Demo</strong> – Full example pages
+                    </li>
+                    <li>
+                        <span class="checklist-icon">□</span>
+                        <strong>Deployed</strong> – Live in production
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer style="background-color: var(--color-white); border-top: var(--border-subtle); padding: var(--spacing-lg); text-align: center; margin-top: auto;">
+        <p style="color: var(--color-text-secondary); margin: 0;">Job Notification App Design System v1.0 — Built on principles of calm, intention, and confidence.</p>
+    </footer>
+
+</body>
+</html>

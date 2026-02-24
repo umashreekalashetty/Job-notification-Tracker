@@ -1,0 +1,165 @@
+/* ============================================
+   GLOBAL STYLES
+   Base typography, spacing, utilities
+   ============================================ */
+
+/* TYPOGRAPHY STYLES */
+
+.h1, h1 {
+  font-family: var(--font-serif);
+  font-size: var(--heading-xl-size);
+  line-height: var(--heading-xl-height);
+  color: var(--color-text-primary);
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  margin-bottom: var(--spacing-md);
+}
+
+.h2, h2 {
+  font-family: var(--font-serif);
+  font-size: var(--heading-lg-size);
+  line-height: var(--heading-lg-height);
+  color: var(--color-text-primary);
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  margin-bottom: var(--spacing-md);
+}
+
+.h3, h3 {
+  font-family: var(--font-serif);
+  font-size: var(--heading-md-size);
+  line-height: var(--heading-md-height);
+  color: var(--color-text-primary);
+  font-weight: 400;
+  margin-bottom: var(--spacing-sm);
+}
+
+.h4, h4 {
+  font-family: var(--font-serif);
+  font-size: var(--heading-sm-size);
+  line-height: var(--heading-sm-height);
+  color: var(--color-text-primary);
+  font-weight: 400;
+  margin-bottom: var(--spacing-sm);
+}
+
+.body-lg,
+p.large {
+  font-size: var(--body-lg-size);
+  line-height: var(--body-lg-height);
+  color: var(--color-text-primary);
+  max-width: var(--text-max-width);
+}
+
+.body-md,
+p {
+  font-size: var(--body-md-size);
+  line-height: var(--body-md-height);
+  color: var(--color-text-primary);
+}
+
+.body-sm,
+small {
+  font-size: var(--body-sm-size);
+  line-height: var(--body-sm-height);
+  color: var(--color-text-secondary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+/* SPACING UTILITIES */
+
+.mt-xs { margin-top: var(--spacing-xs); }
+.mt-sm { margin-top: var(--spacing-sm); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+.mt-xl { margin-top: var(--spacing-xl); }
+
+.mb-xs { margin-bottom: var(--spacing-xs); }
+.mb-sm { margin-bottom: var(--spacing-sm); }
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+.mb-xl { margin-bottom: var(--spacing-xl); }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+.p-xs { padding: var(--spacing-xs); }
+.p-sm { padding: var(--spacing-sm); }
+.p-md { padding: var(--spacing-md); }
+.p-lg { padding: var(--spacing-lg); }
+.p-xl { padding: var(--spacing-xl); }
+
+.px-sm { padding-left: var(--spacing-sm); padding-right: var(--spacing-sm); }
+.px-md { padding-left: var(--spacing-md); padding-right: var(--spacing-md); }
+.px-lg { padding-left: var(--spacing-lg); padding-right: var(--spacing-lg); }
+
+.py-sm { padding-top: var(--spacing-sm); padding-bottom: var(--spacing-sm); }
+.py-md { padding-top: var(--spacing-md); padding-bottom: var(--spacing-md); }
+.py-lg { padding-top: var(--spacing-lg); padding-bottom: var(--spacing-lg); }
+
+/* DISPLAY & VISIBILITY */
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-xs { gap: var(--spacing-xs); }
+.gap-sm { gap: var(--spacing-sm); }
+.gap-md { gap: var(--spacing-md); }
+
+.block { display: block; }
+.inline-block { display: inline-block; }
+.hidden { display: none; }
+
+/* LAYOUT HELPERS */
+
+.container {
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+}
+
+.grid-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+}
+
+@media (max-width: 1024px) {
+  .grid-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* TEXT UTILITIES */
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+/* FOCUS & ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-outline-offset);
+}
+
+/* HORIZONTAL RULE */
+
+hr {
+  border: none;
+  border-top: var(--border-subtle);
+  margin: var(--spacing-lg) 0;
+}

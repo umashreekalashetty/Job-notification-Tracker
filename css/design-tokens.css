@@ -1,0 +1,98 @@
+/* ============================================
+   DESIGN SYSTEM: JOB NOTIFICATION APP
+   Premium SaaS - Calm, Intentional, Confident
+   ============================================ */
+
+:root {
+  /* COLOR SYSTEM - Intentional & Limited */
+  --color-background: #F7F6F3;
+  --color-text-primary: #111111;
+  --color-text-secondary: #5A5854;
+  --color-text-tertiary: #8B8781;
+  --color-accent: #8B0000;
+  --color-accent-hover: #6B0000;
+  --color-success: #4A7C59;
+  --color-success-light: #E8F0E6;
+  --color-warning: #9B7D2F;
+  --color-warning-light: #F5F1E8;
+  --color-error: #8B3333;
+  --color-error-light: #F5E8E8;
+  --color-border: #DDDAD5;
+  --color-border-light: #EFEFED;
+  --color-white: #FFFFFF;
+
+  /* SPACING SCALE - Strict adherence */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --spacing-xl: 64px;
+
+  /* TYPOGRAPHY */
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 
+               'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 
+               'Helvetica Neue', sans-serif;
+
+  /* HEADING SIZES & SPACING */
+  --heading-xl-size: 48px;
+  --heading-xl-height: 1.2;
+  --heading-lg-size: 36px;
+  --heading-lg-height: 1.2;
+  --heading-md-size: 28px;
+  --heading-md-height: 1.3;
+  --heading-sm-size: 20px;
+  --heading-sm-height: 1.4;
+
+  /* BODY TEXT */
+  --body-lg-size: 18px;
+  --body-lg-height: 1.8;
+  --body-md-size: 16px;
+  --body-md-height: 1.6;
+  --body-sm-size: 14px;
+  --body-sm-height: 1.6;
+
+  /* BORDER & RADIUS */
+  --border-radius: 4px;
+  --border-width: 1px;
+  --border-subtle: 1px solid var(--color-border-light);
+  --border-standard: 1px solid var(--color-border);
+
+  /* SHADOWS - Minimal, intentional */
+  --shadow-none: none;
+  --shadow-soft: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* TRANSITIONS - Smooth, not flashy */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 200ms ease-in-out;
+
+  /* FOCUS STATES - Accessibility */
+  --focus-outline: 2px solid var(--color-accent);
+  --focus-outline-offset: 2px;
+
+  /* LAYOUT */
+  --container-max-width: 1440px;
+  --workspace-width: 70%;
+  --sidebar-width: 30%;
+  --text-max-width: 720px;
+}
+
+/* CSS Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
